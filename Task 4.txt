@@ -1,0 +1,2 @@
+select count(price) from hw_schema.products
+where price >= 20 and price <= 100

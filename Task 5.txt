@@ -1,0 +1,2 @@
+select supplier_id, count(id), avg(price) from hw_schema.products
+group by supplier_id

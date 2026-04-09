@@ -1,0 +1,3 @@
+select distinct category_id, price from hw_schema.products
+order by price DESC
+limit 10
